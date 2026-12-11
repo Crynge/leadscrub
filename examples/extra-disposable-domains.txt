@@ -1,0 +1,3 @@
+# One domain per line. Add the throwaway providers YOUR lists actually hit;
+# the bundled list in leadscrub is deliberately small and not exhaustive.
+# example-temp-mail.test

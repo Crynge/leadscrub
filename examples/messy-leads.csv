@@ -1,0 +1,20 @@
+First Name,Last Name,Work Email,Company Name,Job Title,Source
+JOHN,SMITH,John.Smith@ACME.com,"ACME, INCORPORATED",VP Sales,conference
+John,Smith,john.smith@acme.com,Acme Inc,VP Sales,webinar
+John,Smith,jsmith@acme.com,Acme Inc,VP Sales,partner list
+,,info@acme.com,Acme Inc,,website scrape
+,,sales-team@globex.de,Globex gmbh,,website scrape
+mary-jane,o'brien,maryjane.obrien@globex.de,Globex gmbh,Head of Marketing,conference
+Robert,MCDONALD,robert.mcdonald@initech.com,Initech LLC,CTO,webinar
+Priya,Sharma,priya@brightpath.in,Brightpath Technologies Pvt. Ltd.,Founder,referral
+Sarah,Chen,sarah.chen@gmial.com,Initech LLC,Product Lead,form fill
+Mike,Jones,mike.jones@gmail.com,,Consultant,form fill
+Mike,Jones,mikejones+news@gmail.com,,Consultant,newsletter
+Temp,User,temp123@mailinator.com,Nowhere,,form fill
+Bad,Syntax,not-an-email,Acme Inc,Manager,old CRM
+No,Email,,Acme Inc,Manager,old CRM
+Dot,Problem,a..b@initech.com,Initech LLC,,old CRM
+,,r.lee@initech.com,Initech LLC,Ops Lead,partner list
+Lena,Fischer,lena.fischer@northwind.example.com,,,conference
+Ada,Lovelace,ada@analytical.example.co.uk,Analytical Engines Limited,Chief Engineer,referral
+Tomas,Rivera,tomas.rivera@contoso.example.com,CONTOSO CORPORATION,Revenue Operations Manager,webinar

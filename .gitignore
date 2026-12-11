@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+# lead lists are other people's contact data — never commit real ones
+*.csv
+!examples/*.csv
+leadscrub-out/
